@@ -15,6 +15,9 @@
   <a href="https://www.kaggle.com/betlszek">
     <img src="https://img.shields.io/badge/Kaggle-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle"/>
   </a>
+  <a href="mailto:betulszk85@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+  </a>
 </p>
 
 </div>
@@ -43,17 +46,12 @@ const muruvvetBetul = {
 
 <div align="center">
 
-### 💻 Languages & Core
+### 💻 Araçlar & Diller
 
 <p>
-<img src="https://www.google.com/search?q=https://skillicons.dev/icons%3Fi%3Dpython,github,vscode%26theme%3Ddark" />
-</p>
-
-### 📚 Currently Exploring
-
-<p>
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/Data_Analysis-Learning-6366f1%3Fstyle%3Dflat-square" />
-<img src="https://www.google.com/search?q=https://img.shields.io/badge/Machine_Learning-Interested-6366f1%3Fstyle%3Dflat-square" />
+<img src="https://www.google.com/search?q=https://img.shields.io/badge/python-3670A0%3Fstyle%3Dfor-the-badge%26logo%3Dpython%26logoColor%3Dffdd54" />
+<img src="https://www.google.com/search?q=https://img.shields.io/badge/github-%2523121011.svg%3Fstyle%3Dfor-the-badge%26logo%3Dgithub%26logoColor%3Dwhite" />
+<img src="https://www.google.com/search?q=https://img.shields.io/badge/Visual%2520Studio%2520Code-0078d7.svg%3Fstyle%3Dfor-the-badge%26logo%3Dvisual-studio-code%26logoColor%3Dwhite" />
 </p>
 
 </div>
@@ -77,6 +75,16 @@ const muruvvetBetul = {
 <b>Öğrenme yolculuğumda iş birliklerine ve tavsiyelere her zaman açığım!</b>
 </p>
 
+<a href="mailto:betulszk85@gmail.com">
+<img src="https://www.google.com/search?q=https://img.shields.io/badge/Email_Me-betulszk85%2540gmail.com-6366F1%3Fstyle%3Dfor-the-badge%26logo%3Dgmail%26logoColor%3Dwhite" alt="Email"/>
+</a>
+
+
+
+
+
+
+
 <a href="https://www.linkedin.com/in/m%C3%BCr%C3%BCvvet-bet%C3%BCl-s%C3%BCzek-b2b486388/">
 <img src="https://www.google.com/search?q=https://img.shields.io/badge/Connect_on_LinkedIn-0A66C2%3Fstyle%3Dfor-the-badge%26logo%3Dlinkedin%26logoColor%3Dwhite" alt="LinkedIn"/>
 </a>
@@ -94,3 +102,6 @@ const muruvvetBetul = {
 <div align="center">
 <b>⭐ From <a href="https://www.google.com/search?q=https://github.com/muruvvetbetulsuzek">muruvvetbetulsuzek</a> with ❤️</b>
 </div>
+
+
+```
